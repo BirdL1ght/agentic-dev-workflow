@@ -184,6 +184,10 @@ npm run check
 当前测试：5 个测试文件、19 个用例，覆盖 `formatDate`、字符串工具、
 任务拆解、变更报告以及工作流与仓库的一致性。
 
+本地已验证：`npm run check`、`demo:plan`、`demo:worktree`、
+`demo:bug-case`、`report` 均可运行；Windows 下两个 worktree 各运行
+5 个测试文件、19 个用例通过，清理后无残留 worktree 或演示分支。
+
 CI 配置在 `.github/workflows/ci.yml`：
 
 - push 到 `main` 或提交 PR 时触发
