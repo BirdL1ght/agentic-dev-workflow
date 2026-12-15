@@ -1,0 +1,30 @@
+{
+  "name": "agentic-dev-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lightweight Node.js + TypeScript workflow scaffold for working with AI coding agents.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "tsx src/cli/index.ts check",
+    "plan": "tsx src/cli/index.ts plan",
+    "report": "tsx src/cli/index.ts report",
+    "demo:plan": "tsx scripts/demo-plan.ts",
+    "demo:worktree": "tsx scripts/demo-worktree.ts",
+    "demo:bug-case": "tsx scripts/demo-bug-case.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.19.43",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.12"
+  }
+}
