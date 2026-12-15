@@ -1,5 +1,9 @@
 # agentic-dev-workflow
 
+[![CI](https://github.com/BirdL1ght/agentic-dev-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/BirdL1ght/agentic-dev-workflow/actions/workflows/ci.yml)
+
+仓库地址：<https://github.com/BirdL1ght/agentic-dev-workflow>
+
 一个面向 AI 编程 Agent 的 Node.js + TypeScript 工程工作流脚手架：用
 `AGENTS.md / CLAUDE.md` 约束上下文，用任务拆解和 git worktree 隔离工作区，
 再用类型检查、lint、测试和人工评审把 AI 生成的代码变成可验证的工程产物。
@@ -195,14 +199,14 @@ CI 配置在 `.github/workflows/ci.yml`：
 - 执行 `npm ci`、`npm run check`、`npm run demo:plan`、
   `npm run demo:bug-case`、`npm run demo:worktree`
 
-本地环境和依赖安装已验证。GitHub Actions 需要把仓库推送到 GitHub 并
-触发 push / PR 后才会实际运行并显示绿灯；本仓库当前没有配置远程地址。
+仓库已推送到 GitHub，`main` 分支上的 GitHub Actions 已在 Node 20.x 与
+24.x 两个矩阵任务中通过；PR 会触发同一条质量门禁。
 
 ## 验收对照
 
 | 验收项 | 对应证据 |
 | --- | --- |
-| `npm run check` 一次通过 | 本地已通过；CI 使用相同命令 |
+| `npm run check` 一次通过 | 本地已通过；GitHub Actions（Node 20.x / 24.x）也已通过 |
 | `demo:plan` 输出结构化任务 | 2 个子任务，含涉及文件、依赖、验收命令 |
 | `demo:worktree` 并行测试并清理 | 脚本创建两个 worktree、并行 Vitest、清理分支和目录 |
 | AI bug 案例完整记录 | `examples/ai-bug-case/` 失败证据 + 修复实现 |
